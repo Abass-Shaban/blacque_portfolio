@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abass Shaban | Software Engineer & Cybersecurity Specialist</title>
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Abass Shaban | Software Engineer & Cybersecurity Specialist">
+  <meta name="description" content="Personal portfolio of Abass Shaban - Software Engineer specializing in Software Development, Cybersecurity, and Machine Learning. Building intelligent, secure, and modern digital solutions.">
+  <meta name="keywords" content="Abass Shaban, Software Engineer, Cybersecurity, Machine Learning, Web Developer, Full-Stack, Python, JavaScript, Portfolio">
+  <meta name="author" content="Abass Shaban">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+
+  <!-- Google Fonts (Orbitron for Cyber Tech, Space Grotesk for Headings, Inter for Body, Fira Code for Code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/cyber-theme.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="no-scroll">
+
+  <!-- ====================================================================
+       PRELOADER / CYBER TERMINAL BOOT SEQUENCE
+       ==================================================================== -->
+  <div id="cyber-preloader" aria-live="polite">
+    <div class="loader-terminal-box">
+      <div class="loader-logo-wrap">
+        <img src="assets/images/logo.png" alt="Abass Shaban Logo" class="loader-logo-img">
+      </div>
+      <h2 class="loader-title">ABASS SHABAN</h2>
+      <div class="loader-status" id="loader-status-text">INITIALIZING QUANTUM CORE...</div>
+      <div class="loader-progress-track">
+        <div class="loader-progress-bar" id="loader-progress-bar"></div>
+      </div>
+      <div class="loader-percent" id="loader-progress">0%</div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       CUSTOM CYBER CURSOR (Desktop Only)
+       ==================================================================== -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       STICKY NAVIGATION BAR
+       ==================================================================== -->
+  <header>
+    <nav class="cyber-navbar" id="main-nav" aria-label="Main Navigation">
+      <div class="nav-container">
+        <!-- Brand on Left -->
+        <a href="#home" class="nav-brand" aria-label="Abass Shaban Portfolio Home">
+          <img src="assets/images/logo.png" alt="Abass Shaban Logo" class="brand-logo-img">
+          <div class="brand-text-wrap">
+            <span class="brand-name">ABASS SHABAN</span>
+            <span class="brand-tagline">CYBERTECH &amp; ML</span>
+          </div>
+        </a>
+
+        <!-- Center Nav Links -->
+        <ul class="nav-links-menu" id="nav-links-container" role="menubar">
+          <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+          <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+          <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+          <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+          <li role="none"><a href="#experience" class="nav-link" role="menuitem">Experience</a></li>
+          <li role="none"><a href="#services" class="nav-link" role="menuitem">Services</a></li>
+          <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+          <li role="none" class="mobile-cta-item">
+            <a href="#contact" class="cyber-btn cyber-btn-primary nav-cta-btn">
+              <i class="fa-solid fa-comments"></i> Let's Talk
+            </a>
+          </li>
+        </ul>
+
+        <!-- Right Side CTA (Desktop) -->
+        <div class="nav-right-actions">
+          <a href="#contact" class="cyber-btn cyber-btn-primary nav-cta-btn desktop-only">
+            <i class="fa-solid fa-comments"></i> Let's Talk
+          </a>
+          <!-- Mobile Hamburger Toggle -->
+          <button class="nav-toggle-btn" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         PAGE 1: HOME / HERO SECTION WITH THREE.JS 3D BACKGROUND
+         ==================================================================== -->
+    <section class="hero-section" id="home">
+      <!-- Three.js Canvas Container -->
+      <div id="cyber-canvas-container" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-container">
+        <!-- Hero Left Content -->
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="status-ping"></span>
+            <span>SOFTWARE ENGINEER | CYBERSECURITY | ML</span>
+          </div>
+
+          <h1 class="hero-title">
+            ABASS <span class="title-accent">SHABAN</span>
+          </h1>
+
+          <div class="hero-typewriter-wrapper" aria-live="polite">
+            <span class="typewriter-prefix">&gt;</span>
+            <span id="typewriter-text">Software Engineer</span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <p class="hero-intro">
+            "Building intelligent, secure, and innovative digital solutions through software engineering, cybersecurity, and machine learning."
+          </p>
+
+          <p class="hero-bio">
+            I am Abass Shaban, a passionate software engineer with one year of experience in software development, cybersecurity, and machine learning. I enjoy transforming ideas into functional digital products, building modern websites, exploring intelligent systems, and understanding how to secure digital environments.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="cyber-btn cyber-btn-primary">
+              <i class="fa-solid fa-layer-group"></i> Explore My Work
+            </a>
+            <a href="#contact" class="cyber-btn cyber-btn-outline">
+              <i class="fa-solid fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Avatar / Cyber Tech Hologram Frame -->
+        <div class="hero-avatar-wrapper">
+          <div class="cyber-avatar-frame">
+            <!-- Rotating Orbital Neon Rings -->
+            <div class="avatar-orbital-ring" aria-hidden="true"></div>
+            <div class="avatar-orbital-ring-secondary" aria-hidden="true"></div>
+
+            <!-- Central Shield & Corner Brackets -->
+            <div class="avatar-inner-shield">
+              <span class="corner-bracket corner-tl"></span>
+              <span class="corner-bracket corner-tr"></span>
+              <span class="corner-bracket corner-bl"></span>
+              <span class="corner-bracket corner-br"></span>
+
+              <!-- GLSL WebGL Holographic HUD Shader Canvas -->
+              <canvas id="holo-shader-canvas" class="holo-shader-canvas" aria-hidden="true"></canvas>
+
+              <div class="avatar-photo-box">
+                <!-- User photo placeholder: Abass can easily replace this with their own photo by setting profileImage in js/config.js or placing a file at assets/images/profile.jpg -->
+                <img src="assets/images/logo.png" alt="Abass Shaban Metallic Profile Hologram" class="avatar-main-img" id="hero-avatar-img">
+              </div>
+            </div>
+
+            <!-- Status Tag -->
+            <div class="avatar-badge-status">
+              <span class="status-dot"></span>
+              <span>AVAILABLE FOR HIRE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="hero-scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-text">Scroll Down</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 2: ABOUT ME ("Beyond the Code")
+         ==================================================================== -->
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-user-astronaut"></i> Discover Abass
+          </span>
+          <h2 class="section-title">
+            Beyond the <span class="text-highlight">Code</span>
+          </h2>
+          <p class="section-description">
+            I am a software engineer passionate about technology, innovation, and problem-solving. With one year of experience across software development, cybersecurity, and machine learning, I continuously explore new technologies and develop solutions that address real-world challenges.
+          </p>
+        </div>
+
+        <!-- Quick Experience Highlights -->
+        <div class="about-stats-grid reveal-on-scroll">
+          <div class="stat-item-card">
+            <div class="stat-number">1 Year</div>
+            <div class="stat-label">Practical Dev Experience</div>
+          </div>
+          <div class="stat-item-card">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Websites &amp; Projects Built</div>
+          </div>
+          <div class="stat-item-card">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Security-Minded Engineering</div>
+          </div>
+          <div class="stat-item-card">
+            <div class="stat-number">3 Pillars</div>
+            <div class="stat-label">Dev • Cyber • AI / ML</div>
+          </div>
+        </div>
+
+        <!-- 3 Primary Expertise Pillars (Software Dev, Cybersecurity, Machine Learning) -->
+        <div class="expertise-grid reveal-on-scroll" id="expertise-cards-grid">
+          <!-- Dynamically rendered via js/main.js from js/config.js with full fallback -->
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 3: TECHNICAL SKILLS
+         ==================================================================== -->
+    <section class="skills-section" id="skills">
+      <div class="skills-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-microchip"></i> Core Competencies
+          </span>
+          <h2 class="section-title">
+            Technical <span class="text-highlight">Arsenal</span>
+          </h2>
+          <p class="section-description">
+            A comprehensive catalog of languages, security paradigms, machine learning frameworks, and developer workflows I actively employ.
+          </p>
+        </div>
+
+        <!-- 4 Skill Categories Grid -->
+        <div class="skills-categories-grid reveal-on-scroll" id="skills-categories-grid">
+          <!-- Dynamically rendered from js/config.js without fake percentages -->
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 4: PROJECTS / MY WORK ("Turning Ideas Into Reality")
+         ==================================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="projects-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-diagram-project"></i> Portfolio Showcase
+          </span>
+          <h2 class="section-title">
+            Turning Ideas <span class="text-highlight">Into Reality</span>
+          </h2>
+          <p class="section-description">
+            Explore curated sample project placeholders across Web Development, Cybersecurity, and Machine Learning. All projects can be conveniently customized in the central configuration file.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="projects-filter-bar reveal-on-scroll">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="web-development">Web Development</button>
+          <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+          <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+        </div>
+
+        <!-- Projects Cards Grid -->
+        <div class="projects-grid reveal-on-scroll" id="projects-grid">
+          <!-- Dynamically rendered with 3D Tilt from js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 5: EXPERIENCE ("My Professional Journey")
+         ==================================================================== -->
+    <section class="experience-section" id="experience">
+      <div class="experience-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-timeline"></i> Career Milestones
+          </span>
+          <h2 class="section-title">
+            My Professional <span class="text-highlight">Journey</span>
+          </h2>
+          <p class="section-description">
+            A track record of continuous learning, building practical full-stack websites, exploring cybersecurity environments, and advancing intelligent solutions.
+          </p>
+        </div>
+
+        <!-- Overview Card -->
+        <div class="glass-card experience-overview-card reveal-on-scroll">
+          <div>
+            <h3 class="exp-highlight-title">Software Engineer</h3>
+            <span class="exp-duration-badge">Experience: 1 Year</span>
+            <p class="exp-fields-tag">
+              <strong>Fields:</strong> Software Engineering • Web Development • Cybersecurity • Machine Learning
+            </p>
+          </div>
+          <div>
+            <p class="exp-narrative-text">
+              Throughout my journey as a Software Engineer, I have built practical development experience by engineering responsive websites, studying network and application security defenses, and developing predictive machine learning models. I continually advance my skill set through active coding, problem solving, and staying ahead of modern technological paradigms.
+            </p>
+          </div>
+        </div>
+
+        <!-- Timeline Entries -->
+        <div class="timeline-track reveal-on-scroll" id="timeline-entries-container">
+          <!-- Dynamically populated from js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 6: SERVICES ("What I Can Do For You")
+         ==================================================================== -->
+    <section class="services-section" id="services">
+      <div class="services-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-gears"></i> Solutions &amp; Offerings
+          </span>
+          <h2 class="section-title">
+            What I Can <span class="text-highlight">Do For You</span>
+          </h2>
+          <p class="section-description">
+            Tailored engineering capabilities delivering robust, secure, and modern digital results for your products and business goals.
+          </p>
+        </div>
+
+        <!-- 6 Services Grid -->
+        <div class="services-grid reveal-on-scroll" id="services-grid">
+          <!-- Dynamically rendered from js/config.js -->
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 7: CONTACT ME
+         ==================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="contact-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-satellite-dish"></i> Encrypted Channel
+          </span>
+          <h2 class="section-title">
+            Initiate <span class="text-highlight">Contact</span>
+          </h2>
+          <p class="section-description">
+            Have a project in mind, an engineering opportunity, or wish to collaborate? Transmit your details below.
+          </p>
+        </div>
+
+        <div class="contact-layout reveal-on-scroll">
+          <!-- Left Info Panel -->
+          <div class="glass-card contact-info-panel">
+            <h3 class="contact-lead-title">Let's Build Something Exceptional</h3>
+            <p class="contact-lead-desc">
+              Whether you need a responsive website, an intelligent machine learning pipeline, or a consultation on software security, I am ready to collaborate.
+            </p>
+
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <div class="detail-icon-wrap">
+                  <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <div>
+                  <div class="detail-label">Engineer Name</div>
+                  <div class="detail-value">Abass Shaban</div>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon-wrap">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="detail-label">Direct Email</div>
+                  <a href="mailto:abassshaban9@gmail.com" class="detail-value">abassshaban9@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon-wrap">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div>
+                  <div class="detail-label">Availability</div>
+                  <div class="detail-value">Open to Remote &amp; Worldwide Roles</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="cyber-status-box">
+              <i class="fa-solid fa-circle-check"></i>
+              <p>Direct communication routed straight to <strong>abassshaban9@gmail.com</strong> with 24-hour response commitment.</p>
+            </div>
+          </div>
+
+          <!-- Right Contact Form -->
+          <div class="glass-card contact-form-panel">
+            <!-- Live Feedback Banner (Success / Error states) -->
+            <div id="form-feedback" class="form-feedback-banner" role="alert" aria-live="polite"></div>
+
+            <form id="cyber-contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Full Name *</label>
+                <input type="text" id="contact-name" name="name" class="cyber-input" placeholder="e.g. Alex Morgan" required autocomplete="name">
+                <span class="field-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email" class="form-label">Email Address *</label>
+                <input type="email" id="contact-email" name="email" class="cyber-input" placeholder="e.g. alex@company.com" required autocomplete="email">
+                <span class="field-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject *</label>
+                <input type="text" id="contact-subject" name="subject" class="cyber-input" placeholder="Project Inquiry / Job Opportunity" required>
+                <span class="field-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message *</label>
+                <textarea id="contact-message" name="message" class="cyber-input cyber-textarea" placeholder="Detail your project requirements, scope, or inquiry here..." required></textarea>
+                <span class="field-error"></span>
+              </div>
+
+              <button type="submit" id="contact-submit-btn" class="cyber-btn cyber-btn-primary" style="width: 100%;">
+                <i class="btn-icon fa-solid fa-paper-plane"></i>
+                <span class="btn-text">SEND MESSAGE</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="cyber-divider"></div>
+
+    <!-- ====================================================================
+         PAGE 8: SOCIAL MEDIA AND CONNECT
+         ==================================================================== -->
+    <section class="social-connect-section" id="connect">
+      <div class="social-connect-container">
+        <div class="section-header reveal-on-scroll">
+          <span class="section-badge">
+            <i class="fa-solid fa-network-wired"></i> Digital Matrix
+          </span>
+          <h2 class="section-title">
+            Connect &amp; <span class="text-highlight">Network</span>
+          </h2>
+          <p class="section-description">
+            Reach out through your preferred platform. All profiles and links are centrally configured and editable in <code>js/config.js</code>.
+          </p>
+        </div>
+
+        <!-- Social Media Grid -->
+        <div class="social-connect-grid reveal-on-scroll" id="social-connect-grid">
+          <!-- WhatsApp, LinkedIn, X (Twitter), Instagram, Facebook, GitHub, Email -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="cyber-footer">
+    <div class="footer-container">
+      <div class="footer-top-grid">
+        <!-- Brand & Quote -->
+        <div class="footer-brand-col">
+          <a href="#home" class="footer-brand">
+            <img src="assets/images/logo.png" alt="Abass Shaban Logo" class="brand-logo-img">
+            <div class="brand-text-wrap">
+              <span class="brand-name">ABASS SHABAN</span>
+              <span class="brand-tagline">SOFTWARE ENGINEER</span>
+            </div>
+          </a>
+          <p class="footer-quote">
+            "Engineering the future, one line of code at a time."
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading">Quick Navigation</h4>
+          <ul class="footer-links-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Abass</a></li>
+            <li><a href="#skills">Technical Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Professional Journey</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Connect & Email -->
+        <div>
+          <h4 class="footer-heading">Social Channels</h4>
+          <div class="footer-social-row" id="footer-social-icons">
+            <!-- Rendered from js/config.js -->
+          </div>
+          <p style="margin-top: 18px; font-size: 0.88rem; color: var(--color-text-muted);">
+            Email: <a href="mailto:abassshaban9@gmail.com" style="color: var(--color-accent-bright); text-decoration: none;">abassshaban9@gmail.com</a>
+          </p>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom-bar">
+        <div>
+          &copy; <span id="dynamic-year">2026</span> <strong>Abass Shaban</strong>. All rights reserved.
+        </div>
+        <div>
+          Futuristic CyberTech Architecture • Three.js • GSAP
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       BACK TO TOP BUTTON WITH SCROLL PROGRESS RING
+       ==================================================================== -->
+  <button id="back-to-top" aria-label="Back to top">
+    <svg class="progress-ring" width="50" height="50" aria-hidden="true">
+      <circle class="progress-ring__circle" stroke-width="2.5" cx="25" cy="25" r="22"></circle>
+    </svg>
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ====================================================================
+       PROJECT PREVIEW MODAL
+       ==================================================================== -->
+  <div class="cyber-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-content-panel">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close project modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="modal-sample-notice"></div>
+
+      <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+      <p class="modal-desc" id="modal-project-desc">Project Description</p>
+
+      <div class="modal-tech-pills" id="modal-project-tech"></div>
+
+      <div class="modal-actions" style="display: flex; gap: 12px; margin-top: 20px;">
+        <a href="#" id="modal-github-link" class="cyber-btn cyber-btn-primary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i> Open Repository
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       JAVASCRIPT LIBRARIES & MODULES
+       ==================================================================== -->
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GSAP CDN for smooth animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+  <!-- Portfolio Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/three-background.js"></script>
+  <script src="js/hologram-shader.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

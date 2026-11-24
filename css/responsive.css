@@ -1,0 +1,245 @@
+/**
+ * ====================================================================
+ * ABASS SHABAN - RESPONSIVE STYLESHEET
+ * ====================================================================
+ * Mobile, tablet, laptop, and ultra-wide responsive layouts.
+ * ====================================================================
+ */
+
+/* ====================================================================
+   TABLET & SMALL LAPTOPS (Max Width: 1024px)
+   ==================================================================== */
+@media screen and (max-width: 1024px) {
+  :root {
+    --nav-height: 72px;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 48px;
+  }
+
+  .hero-content {
+    align-items: center;
+  }
+
+  .hero-typewriter-wrapper {
+    justify-content: center;
+  }
+
+  .hero-cta-group {
+    justify-content: center;
+  }
+
+  .hero-avatar-wrapper {
+    order: -1;
+  }
+
+  .cyber-avatar-frame {
+    width: min(80vw, 300px);
+  }
+
+  .about-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-top-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+/* ====================================================================
+   MOBILE NAVIGATION DRAWER (Max Width: 860px)
+   ==================================================================== */
+@media screen and (max-width: 860px) {
+  .desktop-only {
+    display: none !important;
+  }
+
+  .mobile-cta-item {
+    display: block !important;
+    width: 100%;
+  }
+
+  .nav-toggle-btn {
+    display: flex;
+  }
+
+  .nav-links-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: min(85vw, 360px);
+    height: 100vh;
+    background: rgba(12, 7, 24, 0.96);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-left: 1px solid var(--glass-border-hover);
+    box-shadow: -15px 0 35px rgba(0, 0, 0, 0.7);
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 36px;
+    gap: 22px;
+    transition: right 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    z-index: 1050;
+  }
+
+  .nav-links-menu.nav-open {
+    right: 0;
+  }
+
+  .nav-link {
+    font-size: 1.15rem;
+    padding: 8px 0;
+    width: 100%;
+  }
+
+  .nav-link::after {
+    bottom: -2px;
+  }
+
+  .nav-cta-btn {
+    margin-top: 14px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .skills-categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .experience-overview-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}
+
+/* ====================================================================
+   SMALL MOBILE PHONES (Max Width: 576px)
+   ==================================================================== */
+@media screen and (max-width: 576px) {
+  .hero-title {
+    font-size: 2.15rem;
+  }
+
+  .hero-typewriter-wrapper {
+    font-size: 1.05rem;
+  }
+
+  .hero-intro {
+    font-size: 1.02rem;
+  }
+
+  .about-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .stat-item-card {
+    padding: 18px 14px;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .expertise-card,
+  .skill-category-card,
+  .service-card,
+  .contact-info-panel,
+  .contact-form-panel {
+    padding: 24px 20px;
+  }
+
+  .timeline-track::before {
+    left: 14px;
+  }
+
+  .timeline-marker {
+    left: 7px;
+  }
+
+  .timeline-item {
+    padding-left: 42px;
+  }
+
+  .timeline-content {
+    padding: 22px 18px;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .cyber-btn {
+    width: 100%;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+  }
+
+  #back-to-top {
+    bottom: 18px;
+    right: 18px;
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* ====================================================================
+   ACCESSIBILITY: PREFERS REDUCED MOTION
+   ==================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .avatar-orbital-ring,
+  .avatar-orbital-ring-secondary,
+  .pulseLogo,
+  .pingGlow,
+  .mouseWheel {
+    animation: none !important;
+  }
+}
