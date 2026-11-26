@@ -40,7 +40,7 @@ const PORTFOLIO_CONFIG = {
       isConfigured: true
     },
     // Verified Social Profiles
-    linkedin: "www.linkedin.com/in/abass-shaban-83b345336",
+    linkedin: "www.linkedin.com/in/abass-shaban/",
     github: "https://github.com/Abass-Shaban",
     twitter: "https://x.com/AbassShaban_25",
     instagram: "https://www.instagram.com/sheba_abass?avpt=MWg2MHRyb21jbTJ6Yg==",
