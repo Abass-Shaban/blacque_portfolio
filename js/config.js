@@ -40,11 +40,11 @@ const PORTFOLIO_CONFIG = {
       isConfigured: true
     },
     // Verified Social Profiles
-    linkedin: "https://www.linkedin.com/in/abass-shaban-83b345336",
+    linkedin: "https://www.linkedin.com/in/abass-shaban-83b345336?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     github: "https://github.com/Abass-Shaban",
     twitter: "https://x.com/AbassShaban_25",
-    instagram: "https://www.instagram.com/shaba_abass",
-    facebook: "https://www.facebook.com/abass.shaban.placeholder",
+    instagram: "https://www.instagram.com/sheba_abass?avpt=MWg2MHRyb21jbTJ6Yg==",
+    facebook: "https://www.facebook.com/share/1CRrKF92Md",
     email: "mailto:abassshaban9@gmail.com"
   },
 
